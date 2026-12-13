@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Sushi Bake",
+    "protein": "Seafood",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Pumpkin Soup & Garlic Bread",
+    "protein": "Vegetarian",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Spaghetti",
+    "protein": "Pasta",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Japanese Curry",
+    "protein": "Mixed",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Steak",
+    "protein": "Beef",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Dumplings",
+    "protein": "Mixed",
+    "difficulty": "easy"
+  },
+  {
+    "name": "BBQ Wings & Sticky Rice",
+    "protein": "Chicken",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Caesar Salad",
+    "protein": "Vegetarian",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Gnocchi Chorizo",
+    "protein": "Pork",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Tacos",
+    "protein": "Beef",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Salmon Steaks",
+    "protein": "Seafood",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Congee with Donuts",
+    "protein": "Mixed",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Garlic Pasta",
+    "protein": "Pasta",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Beef Massaman",
+    "protein": "Beef",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Shepherd's Pie",
+    "protein": "Beef",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Sausage Rolls",
+    "protein": "Pork",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Chicken Wraps",
+    "protein": "Chicken",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Vietnamese Salad",
+    "protein": "Vegetarian",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Chicken Alfredo",
+    "protein": "Chicken",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Bibimbap",
+    "protein": "Beef",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Chilli Con Carne & Nachos",
+    "protein": "Beef",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Prawn Linguine",
+    "protein": "Seafood",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Potato Soup with Bacon",
+    "protein": "Pork",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Butter Chicken & Roti",
+    "protein": "Chicken",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Gozleme",
+    "protein": "Vegetarian",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Soy Drumsticks",
+    "protein": "Chicken",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Fishbowl Salad",
+    "protein": "Seafood",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Pesto Pasta",
+    "protein": "Pasta",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Hainan Chicken",
+    "protein": "Chicken",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Khao Piek",
+    "protein": "Chicken",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Fish Ball Soup",
+    "protein": "Seafood",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Tomato Soup with Jaffles",
+    "protein": "Vegetarian",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Sinigang",
+    "protein": "Pork",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Caldereta",
+    "protein": "Beef",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Lamb Kebab Tray Bake",
+    "protein": "Lamb",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Oyakodon",
+    "protein": "Chicken",
+    "difficulty": "medium"
+  },
+  {
+    "name": "Sweet Potato Salad",
+    "protein": "Vegetarian",
+    "difficulty": "easy"
+  },
+  {
+    "name": "Pho Ga",
+    "protein": "Chicken",
+    "difficulty": "hard"
+  },
+  {
+    "name": "Tom Khem",
+    "protein": "Pork",
+    "difficulty": "hard"
+  },
+  {
+    "name": "CR Nachos",
+    "protein": "Beef",
+    "difficulty": "easy"
+  }
+]
