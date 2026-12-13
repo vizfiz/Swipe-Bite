@@ -88,6 +88,106 @@
         return shuffled;
       }
 
+      function getMealIngredients(meal) {
+        const name = meal.name.toLowerCase();
+        if (name.includes("teriyaki chicken")) return [
+          { name: "Chicken breast", quantity: 1.2, unit: "kg" },
+          { name: "Jasmine rice", quantity: 800, unit: "g" },
+          { name: "Soy sauce", quantity: 160, unit: "ml" },
+          { name: "Honey", quantity: 120, unit: "g" },
+          { name: "Spring onions", quantity: 1, unit: "bunch" },
+          { name: "Garlic", quantity: 1, unit: "bulb" }
+        ];
+        if (name.includes("beef burger")) return [
+          { name: "Beef mince", quantity: 1, unit: "kg" },
+          { name: "Burger buns", quantity: 8, unit: "buns" },
+          { name: "Cheddar cheese", quantity: 400, unit: "g" },
+          { name: "Tomatoes", quantity: 4, unit: "whole" },
+          { name: "Lettuce", quantity: 1, unit: "head" },
+          { name: "Burger sauce", quantity: 300, unit: "ml" }
+        ];
+        if (name.includes("gyudon")) return [
+          { name: "Thinly sliced beef", quantity: 900, unit: "g" },
+          { name: "Jasmine rice", quantity: 800, unit: "g" },
+          { name: "Onions", quantity: 4, unit: "whole" },
+          { name: "Soy sauce", quantity: 120, unit: "ml" },
+          { name: "Mirin", quantity: 120, unit: "ml" },
+          { name: "Spring onions", quantity: 1, unit: "bunch" },
+          { name: "Eggs", quantity: 4, unit: "whole" }
+        ];
+        if (name.includes("egg fried rice")) return [
+          { name: "Cooked rice", quantity: 1.2, unit: "kg" },
+          { name: "Eggs", quantity: 8, unit: "whole" },
+          { name: "Spring onions", quantity: 1, unit: "bunch" },
+          { name: "Frozen peas", quantity: 400, unit: "g" },
+          { name: "Soy sauce", quantity: 100, unit: "ml" },
+          { name: "Garlic", quantity: 1, unit: "bulb" }
+        ];
+        if (name.includes("loaded cheese toasty")) return [
+          { name: "Sourdough bread", quantity: 16, unit: "slices" },
+          { name: "Cheddar cheese", quantity: 800, unit: "g" },
+          { name: "Butter", quantity: 200, unit: "g" },
+          { name: "Red onion", quantity: 2, unit: "whole" },
+          { name: "Tomatoes", quantity: 4, unit: "whole" }
+        ];
+        if (name.includes("pasta") || name.includes("linguine") || name.includes("gnocchi") || name.includes("spaghetti")) return [
+          { name: "Dried pasta or gnocchi", quantity: 800, unit: "g" },
+          { name: "Tomato passata", quantity: 800, unit: "ml" },
+          { name: "Parmesan", quantity: 250, unit: "g" },
+          { name: "Garlic", quantity: 2, unit: "bulbs" },
+          { name: "Fresh basil", quantity: 1, unit: "bunch" },
+          { name: "Olive oil", quantity: 150, unit: "ml" }
+        ];
+        if (meal.category === "Chicken") return [
+          { name: "Chicken", quantity: 1.2, unit: "kg" },
+          { name: "Rice or vegetables", quantity: 800, unit: "g" },
+          { name: "Onions", quantity: 3, unit: "whole" },
+          { name: "Garlic", quantity: 1, unit: "bulb" },
+          { name: "Soy or cooking sauce", quantity: 300, unit: "ml" }
+        ];
+        if (meal.category === "Beef") return [
+          { name: "Beef", quantity: 1.2, unit: "kg" },
+          { name: "Rice or potatoes", quantity: 1.2, unit: "kg" },
+          { name: "Onions", quantity: 3, unit: "whole" },
+          { name: "Garlic", quantity: 1, unit: "bulb" },
+          { name: "Tomatoes", quantity: 6, unit: "whole" }
+        ];
+        if (meal.category === "Seafood") return [
+          { name: "Seafood", quantity: 1.2, unit: "kg" },
+          { name: "Rice or pasta", quantity: 800, unit: "g" },
+          { name: "Garlic", quantity: 1, unit: "bulb" },
+          { name: "Lemons", quantity: 3, unit: "whole" },
+          { name: "Fresh herbs", quantity: 1, unit: "bunch" }
+        ];
+        if (meal.category === "Pork") return [
+          { name: "Pork", quantity: 1.2, unit: "kg" },
+          { name: "Rice or potatoes", quantity: 1.2, unit: "kg" },
+          { name: "Onions", quantity: 3, unit: "whole" },
+          { name: "Garlic", quantity: 1, unit: "bulb" },
+          { name: "Cooking sauce", quantity: 300, unit: "ml" }
+        ];
+        return [
+          { name: "Main meal ingredients", quantity: 1.2, unit: "kg" },
+          { name: "Vegetables", quantity: 1, unit: "kg" },
+          { name: "Rice or potatoes", quantity: 1, unit: "kg" },
+          { name: "Onions", quantity: 3, unit: "whole" },
+          { name: "Garlic", quantity: 1, unit: "bulb" }
+        ];
+      }
+
+      function buildGroceryList(meals) {
+        const combined = new Map();
+        meals.forEach((meal) => {
+          getMealIngredients(meal).forEach((ingredient) => {
+            const key = `${ingredient.name.toLowerCase()}|${ingredient.unit}`;
+            const current = combined.get(key);
+            if (current) current.quantity += ingredient.quantity;
+            else combined.set(key, { ...ingredient });
+          });
+        });
+        return [...combined.values()].sort((a, b) => a.name.localeCompare(b.name));
+      }
+
       function App() {
         const [catalogMeals, setCatalogMeals] = useState(null);
         const [mealLoadError, setMealLoadError] = useState("");
@@ -96,11 +196,13 @@
         const [pickedIds, setPickedIds] = useState(() => readSaved(STORAGE.picks, []));
         const [skippedIds, setSkippedIds] = useState(() => readSaved(STORAGE.skipped, []));
         const [formOpen, setFormOpen] = useState(false);
+        const [weekPopupOpen, setWeekPopupOpen] = useState(false);
         const [activeTab, setActiveTab] = useState("discover");
         const [notice, setNotice] = useState("");
         const [drag, setDrag] = useState({ x: 0, y: 0 });
         const dragStart = useRef(null);
         const formName = useRef(null);
+        const weekPopupShown = useRef(false);
 
         const meals = useMemo(() => shuffleMeals([...(catalogMeals || []), ...customMeals]), [catalogMeals, customMeals]);
         const pickedMeals = meals.filter((meal) => pickedIds.includes(meal.id));
@@ -159,6 +261,12 @@
         useEffect(() => {
           if (formOpen && formName.current) formName.current.focus();
         }, [formOpen]);
+        useEffect(() => {
+          if (pickedIds.length === 7 && !weekPopupShown.current) {
+            weekPopupShown.current = true;
+            setWeekPopupOpen(true);
+          }
+        }, [pickedIds.length]);
 
         function decide(meal, liked) {
           if (!meal) return;
@@ -199,15 +307,19 @@
           setNotice(`${meal.name} added to your meal deck`);
         }
 
-        function emailSummary() {
+        function emailSummary(upcomingWeek = false) {
           if (!pickedMeals.length) {
             setNotice("Pick a meal first to build your dinner shortlist");
             return;
           }
-          const subject = encodeURIComponent("Our dinner shortlist 🍽️");
+          const groceryList = buildGroceryList(pickedMeals);
+          const subject = encodeURIComponent(upcomingWeek ? "Our meals and grocery list for the upcoming week 🍽️" : "Our dinner shortlist 🍽️");
           const body = encodeURIComponent(
-            `Here are the meals we picked with SwipeBite:\n\n${pickedMeals.map((meal, index) => `${index + 1}. ${meal.name} — ${meal.time} min`).join("\n")}\n\nWhich one should we make tonight?`
+            upcomingWeek
+              ? `MEALS FOR THE UPCOMING WEEK\n\n${pickedMeals.map((meal, index) => `${index + 1}. ${meal.name} — ${meal.time} min`).join("\n")}\n\nGROCERY LIST — QUANTITIES FOR 4 ADULTS\n\n${groceryList.map((ingredient) => `- ${ingredient.name}: ${ingredient.quantity} ${ingredient.unit}`).join("\n")}\n\nPlanned with the choices from SwipeBite.`
+              : `Here are the meals we picked with SwipeBite:\n\n${pickedMeals.map((meal, index) => `${index + 1}. ${meal.name} — ${meal.time} min`).join("\n")}\n\nWhich one should we make tonight?`
           );
+          setWeekPopupOpen(false);
           window.location.href = `mailto:?subject=${subject}&body=${body}`;
         }
 
@@ -418,6 +530,20 @@
             </main>
 
             {notice && <div role="status" className="fixed bottom-5 left-1/2 z-40 -translate-x-1/2 rounded-full bg-ink px-5 py-3 text-center text-sm font-semibold text-white shadow-xl">{notice}</div>}
+
+            {weekPopupOpen && (
+              <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/40 p-4 backdrop-blur-sm" onMouseDown={(event) => { if (event.target === event.currentTarget) setWeekPopupOpen(false); }}>
+                <div role="dialog" aria-modal="true" aria-labelledby="week-popup-heading" className="pop-in w-full max-w-md rounded-[28px] bg-paper p-6 text-center shadow-2xl sm:p-8">
+                  <div className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-lime/70 text-3xl">📅</div>
+                  <h2 id="week-popup-heading" className="font-display mt-5 text-3xl font-extrabold tracking-tight">Seven meals for the week!</h2>
+                  <p className="mt-3 text-sm leading-6 text-ink/60">Email your choices for the upcoming week, with a combined grocery list quantified for 4 adults.</p>
+                  <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                    <button onClick={() => setWeekPopupOpen(false)} className="flex-1 rounded-full bg-white px-5 py-3 text-sm font-bold text-ink/60">Maybe later</button>
+                    <button onClick={() => emailSummary(true)} className="flex-1 rounded-full bg-leaf px-5 py-3 text-sm font-bold text-white shadow-lg shadow-leaf/15">Email meal & grocery plan <span aria-hidden="true">→</span></button>
+                  </div>
+                </div>
+              </div>
+            )}
 
             {formOpen && (
               <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/40 p-4 backdrop-blur-sm" onMouseDown={(event) => { if (event.target === event.currentTarget) setFormOpen(false); }}>
