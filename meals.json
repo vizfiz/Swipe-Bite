@@ -250,5 +250,50 @@
     "emoji": "🧀",
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=85",
     "description": "Crunchy nachos piled with seasoned beef, melted cheese and fresh, colorful toppings."
+  },
+  {
+    "id": "dads-teriyaki-chicken-rice",
+    "name": "Dad's Teriyaki Chicken and Rice",
+    "category": "Chicken",
+    "time": 30,
+    "emoji": "🍗",
+    "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=85",
+    "description": "Glazed chicken coated in a sweet-savory teriyaki sauce, served over fluffy steamed rice with scallions."
+  },
+  {
+    "id": "dads-beef-burgers",
+    "name": "Dad's Beef Burgers",
+    "category": "Beef",
+    "time": 25,
+    "emoji": "🍔",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85",
+    "description": "Juicy seasoned beef patties with melted cheese, crisp lettuce and tomato in a toasted bun."
+  },
+  {
+    "id": "dads-gyudon",
+    "name": "Dad's Gyudon",
+    "category": "Beef",
+    "time": 20,
+    "emoji": "🍚",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
+    "description": "Thinly sliced beef and sweet onions simmered in soy, mirin and ginger, piled over Japanese rice."
+  },
+  {
+    "id": "dads-egg-fried-rice",
+    "name": "Dad's Egg Fried Rice",
+    "category": "Vegetarian",
+    "time": 15,
+    "emoji": "🍳",
+    "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1200&q=85",
+    "description": "Wok-fried rice tossed with fluffy scrambled egg, spring onions and peas in a savory soy dressing."
+  },
+  {
+    "id": "dads-loaded-cheese-toasty",
+    "name": "Dad's Loaded Cheese Toasty",
+    "category": "Vegetarian",
+    "time": 15,
+    "emoji": "🥪",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1200&q=85",
+    "description": "Golden toasted bread packed with plenty of melted cheese and savory fillings, cooked until crisp."
   }
 ]
