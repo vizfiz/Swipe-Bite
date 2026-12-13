@@ -351,8 +351,8 @@
     "description": "Pork gently braised in a sweet-savory sauce until tender, served with plenty of rice."
   },
   {
-    "id": "cnachos",
-    "name": "CNachos",
+    "id": "nachos",
+    "name": "Nachos",
     "category": "Beef",
     "time": 15,
     "emoji": "🧀",
