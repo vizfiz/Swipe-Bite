@@ -48,7 +48,7 @@
     "id": "dumplings",
     "name": "Dumplings",
     "category": "Mixed",
-    "time": 45,
+    "time": 15,
     "emoji": "🥟",
     "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=85",
     "description": "Tender dumplings with a golden sear, savory filling and a dipping sauce on the side."
@@ -66,7 +66,7 @@
     "id": "caesar-salad",
     "name": "Caesar Salad",
     "category": "Vegetarian",
-    "time": 15,
+    "time": 30,
     "emoji": "🥗",
     "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=1200&q=85",
     "description": "Crisp romaine, crunchy croutons and parmesan coated in a creamy Caesar dressing."
@@ -75,7 +75,7 @@
     "id": "gnocchi-chorizo",
     "name": "Gnocchi Chorizo",
     "category": "Pork",
-    "time": 30,
+    "time": 15,
     "emoji": "🍝",
     "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=85",
     "description": "Pillowy gnocchi and smoky chorizo come together in a rich, hearty skillet."
@@ -84,7 +84,7 @@
     "id": "tacos",
     "name": "Tacos",
     "category": "Beef",
-    "time": 30,
+    "time": 45,
     "emoji": "🌮",
     "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1200&q=85",
     "description": "Seasoned beef tucked into warm tortillas with fresh toppings and a squeeze of lime."
@@ -138,7 +138,7 @@
     "id": "sausage-rolls",
     "name": "Sausage Rolls",
     "category": "Pork",
-    "time": 30,
+    "time": 45,
     "emoji": "🥐",
     "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=85",
     "description": "Flaky pastry wrapped around a well-seasoned sausage filling, baked until crisp and golden."
@@ -156,7 +156,7 @@
     "id": "vietnamese-salad",
     "name": "Vietnamese Salad",
     "category": "Vegetarian",
-    "time": 30,
+    "time": 45,
     "emoji": "🥗",
     "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1200&q=85",
     "description": "A bright Vietnamese-style salad with crisp herbs, fresh vegetables and a zippy dressing."
@@ -180,10 +180,10 @@
     "description": "A colorful Korean rice bowl layered with vegetables, savory beef and a spicy-sweet sauce."
   },
   {
-    "id": "chilli-con-carne-nachos",
-    "name": "Chilli Con Carne & Nachos",
+    "id": "chilli-con-carne",
+    "name": "Chilli Con Carne",
     "category": "Beef",
-    "time": 45,
+    "time": 30,
     "emoji": "🌶️",
     "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=85",
     "description": "Hearty chili con carne spooned over crunchy nachos with melted cheese and fresh toppings."
@@ -201,7 +201,7 @@
     "id": "potato-soup-with-bacon",
     "name": "Potato Soup with Bacon",
     "category": "Pork",
-    "time": 30,
+    "time": 45,
     "emoji": "🍲",
     "image": "https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1200&q=85",
     "description": "Creamy potato soup topped with smoky bacon for a cozy, satisfying bowl."
@@ -210,7 +210,7 @@
     "id": "butter-chicken-roti",
     "name": "Butter Chicken & Roti",
     "category": "Chicken",
-    "time": 45,
+    "time": 30,
     "emoji": "🍛",
     "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1200&q=85",
     "description": "Tender chicken simmered in a creamy, aromatic butter sauce, ready to scoop up with roti."
@@ -237,7 +237,7 @@
     "id": "fishbowl-salad",
     "name": "Fishbowl Salad",
     "category": "Seafood",
-    "time": 15,
+    "time": 45,
     "emoji": "🥗",
     "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=85",
     "description": "A fresh, colorful salad bowl with crisp vegetables and a light, tangy dressing."
@@ -273,7 +273,7 @@
     "id": "fish-ball-soup",
     "name": "Fish Ball Soup",
     "category": "Seafood",
-    "time": 30,
+    "time": 15,
     "emoji": "🍲",
     "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=85",
     "description": "A warming broth filled with tender fish balls, vegetables and fresh herbs."
@@ -291,7 +291,7 @@
     "id": "sinigang",
     "name": "Sinigang",
     "category": "Pork",
-    "time": 45,
+    "time": 30,
     "emoji": "🍲",
     "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
     "description": "A bright, tangy tamarind broth simmered with tender pork and vegetables."
@@ -300,7 +300,7 @@
     "id": "caldereta",
     "name": "Caldereta",
     "category": "Beef",
-    "time": 45,
+    "time": 30,
     "emoji": "🍲",
     "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85",
     "description": "A hearty Filipino-style beef stew with vegetables in a rich tomato-based sauce."
@@ -309,7 +309,7 @@
     "id": "lamb-kebab-tray-bake",
     "name": "Lamb Kebab Tray Bake",
     "category": "Lamb",
-    "time": 30,
+    "time": 45,
     "emoji": "🍢",
     "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=85",
     "description": "Tender lamb kebabs roast alongside vegetables for an easy, savory tray bake."
@@ -318,7 +318,7 @@
     "id": "oyakodon",
     "name": "Oyakodon",
     "category": "Chicken",
-    "time": 30,
+    "time": 15,
     "emoji": "🍚",
     "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=85",
     "description": "A comforting Japanese rice bowl topped with tender chicken and softly cooked egg."
@@ -327,7 +327,7 @@
     "id": "sweet-potato-salad",
     "name": "Sweet Potato Salad",
     "category": "Vegetarian",
-    "time": 30,
+    "time": 45,
     "emoji": "🥗",
     "image": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1200&q=85",
     "description": "Sweet potato adds a hearty touch to this fresh salad with greens and a bright dressing."
@@ -351,10 +351,10 @@
     "description": "Pork gently braised in a sweet-savory sauce until tender, served with plenty of rice."
   },
   {
-    "id": "cr-nachos",
-    "name": "CR Nachos",
+    "id": "cnachos",
+    "name": "CNachos",
     "category": "Beef",
-    "time": 30,
+    "time": 15,
     "emoji": "🧀",
     "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=85",
     "description": "Crunchy nachos piled with seasoned beef, melted cheese and fresh, colorful toppings."
