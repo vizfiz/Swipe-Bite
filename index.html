@@ -63,17 +63,6 @@
     <script type="text/babel">
       const { useEffect, useMemo, useRef, useState } = React;
 
-      const PROTEIN_EMOJI = {
-        Beef: "🥩",
-        Chicken: "🍗",
-        Lamb: "🥙",
-        Mixed: "🍲",
-        Pasta: "🍝",
-        Pork: "🥓",
-        Seafood: "🐟",
-        Vegetarian: "🥗",
-      };
-
       const STORAGE = {
         custom: "swipebite.customMeals.v1",
         picks: "swipebite.pickedMeals.v1",
@@ -118,29 +107,18 @@
               if (!response.ok) throw new Error(`Request failed with status ${response.status}`);
               const data = await response.json();
               if (!Array.isArray(data) || !data.every((meal) =>
-                meal && typeof meal.name === "string" && meal.name.trim() &&
-                typeof meal.protein === "string" && meal.protein.trim() &&
-                typeof meal.difficulty === "string" && meal.difficulty.trim()
+                meal && typeof meal.id === "string" && meal.id.trim() &&
+                typeof meal.name === "string" && meal.name.trim() &&
+                typeof meal.category === "string" && meal.category.trim() &&
+                Number.isFinite(meal.time) && meal.time > 0 &&
+                typeof meal.emoji === "string" && meal.emoji.trim() &&
+                typeof meal.image === "string" && meal.image.trim() &&
+                typeof meal.description === "string" && meal.description.trim()
               )) {
-                throw new Error("meals.json must contain meals with a name, protein, and difficulty.");
+                throw new Error("meals.json must contain meals with id, name, category, time, emoji, image, and description fields.");
               }
-              const loadedMeals = data.map((meal, index) => {
-                const name = meal.name.trim();
-                const protein = meal.protein.trim();
-                const difficulty = meal.difficulty.trim();
-                const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-                return {
-                  id: `catalog-${index + 1}-${slug}`,
-                  name,
-                  category: protein,
-                  difficulty,
-                  emoji: PROTEIN_EMOJI[protein] || "🍽️",
-                  image: "",
-                  description: `${difficulty.charAt(0).toUpperCase()}${difficulty.slice(1)} ${protein.toLowerCase()} meal idea.`,
-                };
-              });
               if (!cancelled) {
-                setCatalogMeals(loadedMeals);
+                setCatalogMeals(data);
                 setMealLoadError("");
               }
             } catch (error) {
@@ -219,7 +197,7 @@
           }
           const subject = encodeURIComponent("Our dinner shortlist 🍽️");
           const body = encodeURIComponent(
-            `Here are the meals we picked with SwipeBite:\n\n${pickedMeals.map((meal, index) => `${index + 1}. ${meal.name} — ${meal.time ? `${meal.time} min` : `${meal.difficulty} difficulty`}`).join("\n")}\n\nWhich one should we make tonight?`
+            `Here are the meals we picked with SwipeBite:\n\n${pickedMeals.map((meal, index) => `${index + 1}. ${meal.name} — ${meal.time} min`).join("\n")}\n\nWhich one should we make tonight?`
           );
           window.location.href = `mailto:?subject=${subject}&body=${body}`;
         }
@@ -353,7 +331,7 @@
                                   <span className="text-xs font-bold uppercase tracking-[.15em] text-white/75">Tonight’s contender</span>
                                   <div className="mt-1 font-display text-2xl font-extrabold tracking-tight">Looks delicious.</div>
                                 </div>
-                                <span className="rounded-full bg-black/25 px-3 py-1.5 text-xs font-semibold backdrop-blur">{currentMeal.time ? `⏱ ${currentMeal.time} min` : `Difficulty · ${currentMeal.difficulty}`}</span>
+                                <span className="rounded-full bg-black/25 px-3 py-1.5 text-xs font-semibold backdrop-blur">⏱ {currentMeal.time} min</span>
                               </div>
                               {drag.x > 25 && <div className="absolute left-6 top-24 rotate-[-12deg] rounded-lg border-[3px] border-lime px-3 py-1 text-2xl font-extrabold uppercase tracking-widest text-lime" style={{ opacity: Math.min(drag.x / 110, 1) }}>Yum!</div>}
                               {drag.x < -25 && <div className="absolute right-6 top-24 rotate-[12deg] rounded-lg border-[3px] border-white px-3 py-1 text-2xl font-extrabold uppercase tracking-widest text-white" style={{ opacity: Math.min(-drag.x / 110, 1) }}>Nope</div>}
@@ -400,7 +378,7 @@
                           {pickedMeals.map((meal) => (
                             <li key={meal.id} className="flex items-center gap-3 rounded-2xl bg-paper p-3">
                               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white text-xl">{meal.emoji}</span>
-                              <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold">{meal.name}</span><span className="mt-0.5 block text-xs text-ink/45">{meal.time ? `${meal.time} min` : `${meal.difficulty} difficulty`} · {meal.category}</span></span>
+                              <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold">{meal.name}</span><span className="mt-0.5 block text-xs text-ink/45">{meal.time} min · {meal.category}</span></span>
                               <button onClick={() => setPickedIds((ids) => ids.filter((id) => id !== meal.id))} className="px-1 text-xl text-ink/30 hover:text-coral" aria-label={`Remove ${meal.name}`}>&times;</button>
                             </li>
                           ))}
