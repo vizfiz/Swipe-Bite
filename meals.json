@@ -1,202 +1,362 @@
 [
   {
+    "id": "sushi-bake",
     "name": "Sushi Bake",
-    "protein": "Seafood",
-    "difficulty": "medium"
+    "category": "Seafood",
+    "time": 45,
+    "emoji": "🍣",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=85",
+    "description": "A savory baked sushi casserole topped with crisp nori, scallions and a drizzle of creamy sauce."
   },
   {
+    "id": "pumpkin-soup-garlic-bread",
     "name": "Pumpkin Soup & Garlic Bread",
-    "protein": "Vegetarian",
-    "difficulty": "easy"
+    "category": "Vegetarian",
+    "time": 40,
+    "emoji": "🍲",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
+    "description": "A velvety pumpkin soup served with warm, buttery garlic bread for dipping."
   },
   {
+    "id": "spaghetti",
     "name": "Spaghetti",
-    "protein": "Pasta",
-    "difficulty": "easy"
+    "category": "Pasta",
+    "time": 25,
+    "emoji": "🍝",
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=85",
+    "description": "Classic spaghetti tossed in a rich tomato sauce with herbs and a generous dusting of parmesan."
   },
   {
+    "id": "japanese-curry",
     "name": "Japanese Curry",
-    "protein": "Mixed",
-    "difficulty": "medium"
+    "category": "Mixed",
+    "time": 45,
+    "emoji": "🍛",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1200&q=85",
+    "description": "A warming Japanese curry with tender vegetables and a rich, gently spiced sauce over rice."
   },
   {
+    "id": "steak",
     "name": "Steak",
-    "protein": "Beef",
-    "difficulty": "medium"
+    "category": "Beef",
+    "time": 30,
+    "emoji": "🥩",
+    "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1200&q=85",
+    "description": "Juicy seared steak with a deeply browned crust and a simple savory pan seasoning."
   },
   {
+    "id": "dumplings",
     "name": "Dumplings",
-    "protein": "Mixed",
-    "difficulty": "easy"
+    "category": "Mixed",
+    "time": 40,
+    "emoji": "🥟",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=85",
+    "description": "Tender dumplings with a golden sear, savory filling and a dipping sauce on the side."
   },
   {
+    "id": "bbq-wings-sticky-rice",
     "name": "BBQ Wings & Sticky Rice",
-    "protein": "Chicken",
-    "difficulty": "medium"
+    "category": "Chicken",
+    "time": 40,
+    "emoji": "🍗",
+    "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=1200&q=85",
+    "description": "Sticky barbecue-glazed wings served with fluffy rice for a sweet-and-savory dinner."
   },
   {
+    "id": "caesar-salad",
     "name": "Caesar Salad",
-    "protein": "Vegetarian",
-    "difficulty": "easy"
+    "category": "Vegetarian",
+    "time": 20,
+    "emoji": "🥗",
+    "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=1200&q=85",
+    "description": "Crisp romaine, crunchy croutons and parmesan coated in a creamy Caesar dressing."
   },
   {
+    "id": "gnocchi-chorizo",
     "name": "Gnocchi Chorizo",
-    "protein": "Pork",
-    "difficulty": "medium"
+    "category": "Pork",
+    "time": 35,
+    "emoji": "🍝",
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=85",
+    "description": "Pillowy gnocchi and smoky chorizo come together in a rich, hearty skillet."
   },
   {
+    "id": "tacos",
     "name": "Tacos",
-    "protein": "Beef",
-    "difficulty": "easy"
+    "category": "Beef",
+    "time": 30,
+    "emoji": "🌮",
+    "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1200&q=85",
+    "description": "Seasoned beef tucked into warm tortillas with fresh toppings and a squeeze of lime."
   },
   {
+    "id": "salmon-steaks",
     "name": "Salmon Steaks",
-    "protein": "Seafood",
-    "difficulty": "medium"
+    "category": "Seafood",
+    "time": 25,
+    "emoji": "🐟",
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=85",
+    "description": "Golden-seared salmon steaks with tender, flaky centers and a bright squeeze of lemon."
   },
   {
+    "id": "congee-with-donuts",
     "name": "Congee with Donuts",
-    "protein": "Mixed",
-    "difficulty": "medium"
+    "category": "Mixed",
+    "time": 45,
+    "emoji": "🍚",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=85",
+    "description": "Comforting rice congee paired with warm donuts for a playful sweet-and-savory meal."
   },
   {
+    "id": "garlic-pasta",
     "name": "Garlic Pasta",
-    "protein": "Pasta",
-    "difficulty": "easy"
+    "category": "Pasta",
+    "time": 20,
+    "emoji": "🍝",
+    "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=1200&q=85",
+    "description": "Silky garlic butter coats pasta with fragrant garlic, herbs and a little parmesan."
   },
   {
+    "id": "beef-massaman",
     "name": "Beef Massaman",
-    "protein": "Beef",
-    "difficulty": "hard"
+    "category": "Beef",
+    "time": 60,
+    "emoji": "🍛",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1200&q=85",
+    "description": "Slow-simmered beef in a fragrant Massaman curry with potatoes and a creamy, warmly spiced sauce."
   },
   {
+    "id": "shepherd-s-pie",
     "name": "Shepherd's Pie",
-    "protein": "Beef",
-    "difficulty": "hard"
+    "category": "Beef",
+    "time": 60,
+    "emoji": "🥧",
+    "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=1200&q=85",
+    "description": "A savory beef and vegetable filling tucked beneath a golden, fluffy mashed-potato topping."
   },
   {
+    "id": "sausage-rolls",
     "name": "Sausage Rolls",
-    "protein": "Pork",
-    "difficulty": "medium"
+    "category": "Pork",
+    "time": 35,
+    "emoji": "🥐",
+    "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=85",
+    "description": "Flaky pastry wrapped around a well-seasoned sausage filling, baked until crisp and golden."
   },
   {
+    "id": "chicken-wraps",
     "name": "Chicken Wraps",
-    "protein": "Chicken",
-    "difficulty": "easy"
+    "category": "Chicken",
+    "time": 25,
+    "emoji": "🌯",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=1200&q=85",
+    "description": "Tender chicken and crunchy vegetables wrapped up with a creamy, tangy dressing."
   },
   {
+    "id": "vietnamese-salad",
     "name": "Vietnamese Salad",
-    "protein": "Vegetarian",
-    "difficulty": "easy"
+    "category": "Vegetarian",
+    "time": 25,
+    "emoji": "🥗",
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1200&q=85",
+    "description": "A bright Vietnamese-style salad with crisp herbs, fresh vegetables and a zippy dressing."
   },
   {
+    "id": "chicken-alfredo",
     "name": "Chicken Alfredo",
-    "protein": "Chicken",
-    "difficulty": "medium"
+    "category": "Chicken",
+    "time": 35,
+    "emoji": "🍝",
+    "image": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1200&q=85",
+    "description": "Tender chicken and pasta are folded into a creamy parmesan sauce with a hint of garlic."
   },
   {
+    "id": "bibimbap",
     "name": "Bibimbap",
-    "protein": "Beef",
-    "difficulty": "hard"
+    "category": "Beef",
+    "time": 40,
+    "emoji": "🍚",
+    "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=85",
+    "description": "A colorful Korean rice bowl layered with vegetables, savory beef and a spicy-sweet sauce."
   },
   {
+    "id": "chilli-con-carne-nachos",
     "name": "Chilli Con Carne & Nachos",
-    "protein": "Beef",
-    "difficulty": "medium"
+    "category": "Beef",
+    "time": 40,
+    "emoji": "🌶️",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=85",
+    "description": "Hearty chili con carne spooned over crunchy nachos with melted cheese and fresh toppings."
   },
   {
+    "id": "prawn-linguine",
     "name": "Prawn Linguine",
-    "protein": "Seafood",
-    "difficulty": "medium"
+    "category": "Seafood",
+    "time": 35,
+    "emoji": "🍝",
+    "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=1200&q=85",
+    "description": "Prawns and linguine tossed with garlic, lemon and herbs in a light, savory sauce."
   },
   {
+    "id": "potato-soup-with-bacon",
     "name": "Potato Soup with Bacon",
-    "protein": "Pork",
-    "difficulty": "easy"
+    "category": "Pork",
+    "time": 35,
+    "emoji": "🍲",
+    "image": "https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1200&q=85",
+    "description": "Creamy potato soup topped with smoky bacon for a cozy, satisfying bowl."
   },
   {
+    "id": "butter-chicken-roti",
     "name": "Butter Chicken & Roti",
-    "protein": "Chicken",
-    "difficulty": "medium"
+    "category": "Chicken",
+    "time": 40,
+    "emoji": "🍛",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1200&q=85",
+    "description": "Tender chicken simmered in a creamy, aromatic butter sauce, ready to scoop up with roti."
   },
   {
+    "id": "gozleme",
     "name": "Gozleme",
-    "protein": "Vegetarian",
-    "difficulty": "hard"
+    "category": "Vegetarian",
+    "time": 40,
+    "emoji": "🥙",
+    "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=1200&q=85",
+    "description": "Crisp, golden gozleme filled with savory ingredients and served warm from the pan."
   },
   {
+    "id": "soy-drumsticks",
     "name": "Soy Drumsticks",
-    "protein": "Chicken",
-    "difficulty": "easy"
+    "category": "Chicken",
+    "time": 35,
+    "emoji": "🍗",
+    "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1200&q=85",
+    "description": "Juicy drumsticks glazed with a savory soy-based sauce and roasted until glossy."
   },
   {
+    "id": "fishbowl-salad",
     "name": "Fishbowl Salad",
-    "protein": "Seafood",
-    "difficulty": "easy"
+    "category": "Seafood",
+    "time": 20,
+    "emoji": "🥗",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=85",
+    "description": "A fresh, colorful salad bowl with crisp vegetables and a light, tangy dressing."
   },
   {
+    "id": "pesto-pasta",
     "name": "Pesto Pasta",
-    "protein": "Pasta",
-    "difficulty": "easy"
+    "category": "Pasta",
+    "time": 25,
+    "emoji": "🍝",
+    "image": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=1200&q=85",
+    "description": "Pasta coated in fragrant basil pesto with parmesan and a touch of olive oil."
   },
   {
+    "id": "hainan-chicken",
     "name": "Hainan Chicken",
-    "protein": "Chicken",
-    "difficulty": "hard"
+    "category": "Chicken",
+    "time": 45,
+    "emoji": "🍗",
+    "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=1200&q=85",
+    "description": "Poached chicken served with fragrant rice, fresh cucumber and a punchy ginger sauce."
   },
   {
+    "id": "khao-piek",
     "name": "Khao Piek",
-    "protein": "Chicken",
-    "difficulty": "hard"
+    "category": "Chicken",
+    "time": 45,
+    "emoji": "🍜",
+    "image": "https://images.unsplash.com/photo-1574653853027-5d3c7c7ca7b8?auto=format&fit=crop&w=1200&q=85",
+    "description": "A comforting bowl of Khao Piek with tender chicken and soft, chewy rice noodles."
   },
   {
+    "id": "fish-ball-soup",
     "name": "Fish Ball Soup",
-    "protein": "Seafood",
-    "difficulty": "medium"
+    "category": "Seafood",
+    "time": 35,
+    "emoji": "🍲",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=85",
+    "description": "A warming broth filled with tender fish balls, vegetables and fresh herbs."
   },
   {
+    "id": "tomato-soup-with-jaffles",
     "name": "Tomato Soup with Jaffles",
-    "protein": "Vegetarian",
-    "difficulty": "easy"
+    "category": "Vegetarian",
+    "time": 35,
+    "emoji": "🥪",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=85",
+    "description": "Rich tomato soup alongside crisp, cheesy jaffles made for dipping."
   },
   {
+    "id": "sinigang",
     "name": "Sinigang",
-    "protein": "Pork",
-    "difficulty": "hard"
+    "category": "Pork",
+    "time": 50,
+    "emoji": "🍲",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
+    "description": "A bright, tangy tamarind broth simmered with tender pork and vegetables."
   },
   {
+    "id": "caldereta",
     "name": "Caldereta",
-    "protein": "Beef",
-    "difficulty": "hard"
+    "category": "Beef",
+    "time": 50,
+    "emoji": "🍲",
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85",
+    "description": "A hearty Filipino-style beef stew with vegetables in a rich tomato-based sauce."
   },
   {
+    "id": "lamb-kebab-tray-bake",
     "name": "Lamb Kebab Tray Bake",
-    "protein": "Lamb",
-    "difficulty": "medium"
+    "category": "Lamb",
+    "time": 35,
+    "emoji": "🍢",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=85",
+    "description": "Tender lamb kebabs roast alongside vegetables for an easy, savory tray bake."
   },
   {
+    "id": "oyakodon",
     "name": "Oyakodon",
-    "protein": "Chicken",
-    "difficulty": "medium"
+    "category": "Chicken",
+    "time": 35,
+    "emoji": "🍚",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=85",
+    "description": "A comforting Japanese rice bowl topped with tender chicken and softly cooked egg."
   },
   {
+    "id": "sweet-potato-salad",
     "name": "Sweet Potato Salad",
-    "protein": "Vegetarian",
-    "difficulty": "easy"
+    "category": "Vegetarian",
+    "time": 25,
+    "emoji": "🥗",
+    "image": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1200&q=85",
+    "description": "Sweet potato adds a hearty touch to this fresh salad with greens and a bright dressing."
   },
   {
+    "id": "pho-ga",
     "name": "Pho Ga",
-    "protein": "Chicken",
-    "difficulty": "hard"
+    "category": "Chicken",
+    "time": 45,
+    "emoji": "🍜",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=85",
+    "description": "Fragrant chicken noodle soup with fresh herbs, a squeeze of lime and a deeply savory broth."
   },
   {
+    "id": "tom-khem",
     "name": "Tom Khem",
-    "protein": "Pork",
-    "difficulty": "hard"
+    "category": "Pork",
+    "time": 50,
+    "emoji": "🍲",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
+    "description": "Pork gently braised in a sweet-savory sauce until tender, served with plenty of rice."
   },
   {
+    "id": "cr-nachos",
     "name": "CR Nachos",
-    "protein": "Beef",
-    "difficulty": "easy"
+    "category": "Beef",
+    "time": 25,
+    "emoji": "🧀",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=85",
+    "description": "Crunchy nachos piled with seasoned beef, melted cheese and fresh, colorful toppings."
   }
 ]

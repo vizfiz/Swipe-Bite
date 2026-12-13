@@ -63,15 +63,6 @@
     <script type="text/babel">
       const { useEffect, useMemo, useRef, useState } = React;
 
-      const STARTER_MEALS = [
-        { id: "salmon-bowl", name: "Honey garlic salmon bowls", category: "Fresh & feel-good", time: 25, emoji: "🍚", image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=85", description: "Flaky salmon, fluffy rice, crunchy cucumber and a sticky honey-garlic glaze." },
-        { id: "tacos", name: "Crispy cauliflower tacos", category: "Meatless favorite", time: 30, emoji: "🌮", image: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1200&q=85", description: "Golden spiced cauliflower, creamy avocado and a bright squeeze of lime." },
-        { id: "pasta", name: "Creamy tomato basil pasta", category: "Family comfort", time: 20, emoji: "🍝", image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=85", description: "A cozy, silky tomato sauce with fresh basil and plenty of parmesan." },
-        { id: "chicken", name: "Lemon herb roast chicken", category: "Sunday-style", time: 40, emoji: "🍗", image: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1200&q=85", description: "Juicy herby chicken with crispy potatoes and a bright lemon pan sauce." },
-        { id: "stir-fry", name: "Ginger veggie stir-fry", category: "Quick & colorful", time: 20, emoji: "🥦", image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=85", description: "Crisp seasonal vegetables tossed in a punchy ginger-soy sauce." },
-        { id: "burger", name: "Smash burgers & oven fries", category: "Crowd pleaser", time: 35, emoji: "🍔", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85", description: "Crispy-edged burgers, melty cheese and golden fries for the table." },
-      ];
-
       const STORAGE = {
         custom: "swipebite.customMeals.v1",
         picks: "swipebite.pickedMeals.v1",
@@ -89,6 +80,9 @@
       }
 
       function App() {
+        const [catalogMeals, setCatalogMeals] = useState(null);
+        const [mealLoadError, setMealLoadError] = useState("");
+        const [loadAttempt, setLoadAttempt] = useState(0);
         const [customMeals, setCustomMeals] = useState(() => readSaved(STORAGE.custom, []));
         const [pickedIds, setPickedIds] = useState(() => readSaved(STORAGE.picks, []));
         const [skippedIds, setSkippedIds] = useState(() => readSaved(STORAGE.skipped, []));
@@ -99,11 +93,42 @@
         const dragStart = useRef(null);
         const formName = useRef(null);
 
-        const meals = useMemo(() => [...STARTER_MEALS, ...customMeals], [customMeals]);
+        const meals = useMemo(() => [...(catalogMeals || []), ...customMeals], [catalogMeals, customMeals]);
         const pickedMeals = meals.filter((meal) => pickedIds.includes(meal.id));
         const unseenMeals = meals.filter((meal) => !pickedIds.includes(meal.id) && !skippedIds.includes(meal.id));
         const currentMeal = unseenMeals[0];
         const nextMeal = unseenMeals[1];
+
+        useEffect(() => {
+          let cancelled = false;
+          async function loadMeals() {
+            try {
+              const response = await fetch("./meals.json");
+              if (!response.ok) throw new Error(`Request failed with status ${response.status}`);
+              const data = await response.json();
+              if (!Array.isArray(data) || !data.every((meal) =>
+                meal && typeof meal.id === "string" && meal.id.trim() &&
+                typeof meal.name === "string" && meal.name.trim() &&
+                typeof meal.category === "string" && meal.category.trim() &&
+                Number.isFinite(meal.time) && meal.time > 0 &&
+                typeof meal.emoji === "string" && meal.emoji.trim() &&
+                typeof meal.image === "string" && meal.image.trim() &&
+                typeof meal.description === "string" && meal.description.trim()
+              )) {
+                throw new Error("meals.json must contain meals with id, name, category, time, emoji, image, and description fields.");
+              }
+              if (!cancelled) {
+                setCatalogMeals(data);
+                setMealLoadError("");
+              }
+            } catch (error) {
+              console.error("SwipeBite could not load meals.json.", error);
+              if (!cancelled) setMealLoadError("Could not load meal ideas. Check the connection and try again.");
+            }
+          }
+          loadMeals();
+          return () => { cancelled = true; };
+        }, [loadAttempt]);
 
         useEffect(() => {
           try { localStorage.setItem(STORAGE.custom, JSON.stringify(customMeals)); }
@@ -275,7 +300,16 @@
                             </div>
                           </div>
                         )}
-                        {currentMeal ? (
+                        {catalogMeals === null && !mealLoadError ? (
+                          <div role="status" className="absolute inset-0 flex items-center justify-center rounded-[30px] border border-black/5 bg-white px-8 text-center shadow-card">
+                            <p className="text-sm font-semibold text-ink/55">Loading meal ideas…</p>
+                          </div>
+                        ) : mealLoadError ? (
+                          <div role="alert" className="absolute inset-0 flex flex-col items-center justify-center rounded-[30px] border border-black/5 bg-white px-8 text-center shadow-card">
+                            <p className="text-sm font-semibold text-ink/55">{mealLoadError}</p>
+                            <button onClick={() => { setMealLoadError(""); setCatalogMeals(null); setLoadAttempt((attempt) => attempt + 1); }} className="mt-4 rounded-full bg-leaf px-4 py-2.5 text-sm font-bold text-white">Try again</button>
+                          </div>
+                        ) : currentMeal ? (
                           <article
                             key={currentMeal.id}
                             onPointerDown={onPointerDown}
@@ -328,7 +362,7 @@
                       </div>
                       <div className="mt-5 flex w-full max-w-[390px] items-center justify-between px-1">
                         <button onClick={undoLast} disabled={!pickedIds.length} className="text-xs font-bold text-ink/45 transition hover:text-ink disabled:cursor-not-allowed disabled:opacity-30">↶ Undo last pick</button>
-                        <span className="text-xs font-semibold text-ink/40">{unseenMeals.length} {unseenMeals.length === 1 ? "meal" : "meals"} left to explore</span>
+                        <span className="text-xs font-semibold text-ink/40">{catalogMeals === null && !mealLoadError ? "Loading meal ideas…" : `${unseenMeals.length} ${unseenMeals.length === 1 ? "meal" : "meals"} left to explore`}</span>
                       </div>
                     </>
                   ) : (
