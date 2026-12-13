@@ -1,7 +1,7 @@
 [
   {
     "id": "sushi-bake",
-    "name": "Sushi Bake",
+    "name": "Dez's Sushi Bake",
     "category": "Seafood",
     "time": 45,
     "emoji": "🍣",
@@ -10,7 +10,7 @@
   },
   {
     "id": "pumpkin-soup-garlic-bread",
-    "name": "Pumpkin Soup & Garlic Bread",
+    "name": "Dez's Pumpkin Soup & Garlic Bread",
     "category": "Vegetarian",
     "time": 45,
     "emoji": "🍲",
@@ -19,7 +19,7 @@
   },
   {
     "id": "spaghetti",
-    "name": "Spaghetti",
+    "name": "Athiya's Spaghetti",
     "category": "Pasta",
     "time": 30,
     "emoji": "🍝",
@@ -27,17 +27,8 @@
     "description": "Classic spaghetti tossed in a rich tomato sauce with herbs and a generous dusting of parmesan."
   },
   {
-    "id": "japanese-curry",
-    "name": "Japanese Curry",
-    "category": "Mixed",
-    "time": 45,
-    "emoji": "🍛",
-    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1200&q=85",
-    "description": "A warming Japanese curry with tender vegetables and a rich, gently spiced sauce over rice."
-  },
-  {
     "id": "steak",
-    "name": "Steak",
+    "name": "Viriya's Steak",
     "category": "Beef",
     "time": 30,
     "emoji": "🥩",
@@ -46,7 +37,7 @@
   },
   {
     "id": "dumplings",
-    "name": "Dumplings",
+    "name": "Daddy's Dumplings",
     "category": "Mixed",
     "time": 15,
     "emoji": "🥟",
@@ -55,7 +46,7 @@
   },
   {
     "id": "bbq-wings-sticky-rice",
-    "name": "BBQ Wings & Sticky Rice",
+    "name": "Viriya's BBQ Wings & Sticky Rice",
     "category": "Chicken",
     "time": 45,
     "emoji": "🍗",
@@ -64,7 +55,7 @@
   },
   {
     "id": "caesar-salad",
-    "name": "Caesar Salad",
+    "name": "Dez's Caesar Salad",
     "category": "Vegetarian",
     "time": 30,
     "emoji": "🥗",
@@ -73,7 +64,7 @@
   },
   {
     "id": "gnocchi-chorizo",
-    "name": "Gnocchi Chorizo",
+    "name": "Dez's Gnocchi Chorizo",
     "category": "Pork",
     "time": 15,
     "emoji": "🍝",
@@ -82,7 +73,7 @@
   },
   {
     "id": "tacos",
-    "name": "Tacos",
+    "name": "Soraya & Mettayo's Tacos",
     "category": "Beef",
     "time": 45,
     "emoji": "🌮",
@@ -91,7 +82,7 @@
   },
   {
     "id": "salmon-steaks",
-    "name": "Salmon Steaks",
+    "name": "Daddy's Salmon Steaks",
     "category": "Seafood",
     "time": 30,
     "emoji": "🐟",
@@ -99,17 +90,8 @@
     "description": "Golden-seared salmon steaks with tender, flaky centers and a bright squeeze of lemon."
   },
   {
-    "id": "congee-with-donuts",
-    "name": "Congee with Donuts",
-    "category": "Mixed",
-    "time": 45,
-    "emoji": "🍚",
-    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=85",
-    "description": "Comforting rice congee paired with warm donuts for a playful sweet-and-savory meal."
-  },
-  {
     "id": "garlic-pasta",
-    "name": "Garlic Pasta",
+    "name": "Daddy's Garlic Pasta",
     "category": "Pasta",
     "time": 15,
     "emoji": "🍝",
@@ -118,7 +100,7 @@
   },
   {
     "id": "beef-massaman",
-    "name": "Beef Massaman",
+    "name": "Mummy's Beef Massaman",
     "category": "Beef",
     "time": 45,
     "emoji": "🍛",
@@ -127,7 +109,7 @@
   },
   {
     "id": "shepherd-s-pie",
-    "name": "Shepherd's Pie",
+    "name": "Mummy's Shepherd's Pie",
     "category": "Beef",
     "time": 45,
     "emoji": "🥧",
@@ -136,7 +118,7 @@
   },
   {
     "id": "sausage-rolls",
-    "name": "Sausage Rolls",
+    "name": "Mummy's Sausage Rolls",
     "category": "Pork",
     "time": 45,
     "emoji": "🥐",
@@ -145,7 +127,7 @@
   },
   {
     "id": "chicken-wraps",
-    "name": "Chicken Wraps",
+    "name": "Viriya's Chicken Wraps",
     "category": "Chicken",
     "time": 30,
     "emoji": "🌯",
@@ -153,17 +135,8 @@
     "description": "Tender chicken and crunchy vegetables wrapped up with a creamy, tangy dressing."
   },
   {
-    "id": "vietnamese-salad",
-    "name": "Vietnamese Salad",
-    "category": "Vegetarian",
-    "time": 45,
-    "emoji": "🥗",
-    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1200&q=85",
-    "description": "A bright Vietnamese-style salad with crisp herbs, fresh vegetables and a zippy dressing."
-  },
-  {
     "id": "chicken-alfredo",
-    "name": "Chicken Alfredo",
+    "name": "Mummy's Chicken Alfredo",
     "category": "Chicken",
     "time": 30,
     "emoji": "🍝",
@@ -172,7 +145,7 @@
   },
   {
     "id": "bibimbap",
-    "name": "Bibimbap",
+    "name": "Mummy's Bibimbap",
     "category": "Beef",
     "time": 45,
     "emoji": "🍚",
@@ -180,17 +153,8 @@
     "description": "A colorful Korean rice bowl layered with vegetables, savory beef and a spicy-sweet sauce."
   },
   {
-    "id": "chilli-con-carne",
-    "name": "Chilli Con Carne",
-    "category": "Beef",
-    "time": 30,
-    "emoji": "🌶️",
-    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=85",
-    "description": "Hearty chili con carne spooned over crunchy nachos with melted cheese and fresh toppings."
-  },
-  {
     "id": "prawn-linguine",
-    "name": "Prawn Linguine",
+    "name": "Daddy's Prawn Linguine",
     "category": "Seafood",
     "time": 30,
     "emoji": "🍝",
@@ -198,17 +162,8 @@
     "description": "Prawns and linguine tossed with garlic, lemon and herbs in a light, savory sauce."
   },
   {
-    "id": "potato-soup-with-bacon",
-    "name": "Potato Soup with Bacon",
-    "category": "Pork",
-    "time": 45,
-    "emoji": "🍲",
-    "image": "https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1200&q=85",
-    "description": "Creamy potato soup topped with smoky bacon for a cozy, satisfying bowl."
-  },
-  {
     "id": "butter-chicken-roti",
-    "name": "Butter Chicken & Roti",
+    "name": "Athiya's Butter Chicken & Roti",
     "category": "Chicken",
     "time": 30,
     "emoji": "🍛",
@@ -217,7 +172,7 @@
   },
   {
     "id": "gozleme",
-    "name": "Gozleme",
+    "name": "Mummy's Gozleme",
     "category": "Vegetarian",
     "time": 45,
     "emoji": "🥙",
@@ -226,7 +181,7 @@
   },
   {
     "id": "soy-drumsticks",
-    "name": "Soy Drumsticks",
+    "name": "Daddy's Soy Drumsticks",
     "category": "Chicken",
     "time": 30,
     "emoji": "🍗",
@@ -235,7 +190,7 @@
   },
   {
     "id": "fishbowl-salad",
-    "name": "Fishbowl Salad",
+    "name": "Mummy's Fishbowl Salad",
     "category": "Seafood",
     "time": 45,
     "emoji": "🥗",
@@ -244,7 +199,7 @@
   },
   {
     "id": "pesto-pasta",
-    "name": "Pesto Pasta",
+    "name": "Mummy's Pesto Pasta",
     "category": "Pasta",
     "time": 30,
     "emoji": "🍝",
@@ -253,7 +208,7 @@
   },
   {
     "id": "hainan-chicken",
-    "name": "Hainan Chicken",
+    "name": "Viriya's Hainan Chicken",
     "category": "Chicken",
     "time": 45,
     "emoji": "🍗",
@@ -261,26 +216,8 @@
     "description": "Poached chicken served with fragrant rice, fresh cucumber and a punchy ginger sauce."
   },
   {
-    "id": "khao-piek",
-    "name": "Khao Piek",
-    "category": "Chicken",
-    "time": 45,
-    "emoji": "🍜",
-    "image": "https://images.unsplash.com/photo-1574653853027-5d3c7c7ca7b8?auto=format&fit=crop&w=1200&q=85",
-    "description": "A comforting bowl of Khao Piek with tender chicken and soft, chewy rice noodles."
-  },
-  {
-    "id": "fish-ball-soup",
-    "name": "Fish Ball Soup",
-    "category": "Seafood",
-    "time": 15,
-    "emoji": "🍲",
-    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=85",
-    "description": "A warming broth filled with tender fish balls, vegetables and fresh herbs."
-  },
-  {
     "id": "tomato-soup-with-jaffles",
-    "name": "Tomato Soup with Jaffles",
+    "name": "Soraya's Tomato Soup with Jaffles",
     "category": "Vegetarian",
     "time": 30,
     "emoji": "🥪",
@@ -288,44 +225,8 @@
     "description": "Rich tomato soup alongside crisp, cheesy jaffles made for dipping."
   },
   {
-    "id": "sinigang",
-    "name": "Sinigang",
-    "category": "Pork",
-    "time": 30,
-    "emoji": "🍲",
-    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
-    "description": "A bright, tangy tamarind broth simmered with tender pork and vegetables."
-  },
-  {
-    "id": "caldereta",
-    "name": "Caldereta",
-    "category": "Beef",
-    "time": 30,
-    "emoji": "🍲",
-    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85",
-    "description": "A hearty Filipino-style beef stew with vegetables in a rich tomato-based sauce."
-  },
-  {
-    "id": "lamb-kebab-tray-bake",
-    "name": "Lamb Kebab Tray Bake",
-    "category": "Lamb",
-    "time": 45,
-    "emoji": "🍢",
-    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=85",
-    "description": "Tender lamb kebabs roast alongside vegetables for an easy, savory tray bake."
-  },
-  {
-    "id": "oyakodon",
-    "name": "Oyakodon",
-    "category": "Chicken",
-    "time": 15,
-    "emoji": "🍚",
-    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=85",
-    "description": "A comforting Japanese rice bowl topped with tender chicken and softly cooked egg."
-  },
-  {
     "id": "sweet-potato-salad",
-    "name": "Sweet Potato Salad",
+    "name": "Mummya's Sweet Potato Salad",
     "category": "Vegetarian",
     "time": 45,
     "emoji": "🥗",
@@ -333,17 +234,8 @@
     "description": "Sweet potato adds a hearty touch to this fresh salad with greens and a bright dressing."
   },
   {
-    "id": "pho-ga",
-    "name": "Pho Ga",
-    "category": "Chicken",
-    "time": 45,
-    "emoji": "🍜",
-    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=85",
-    "description": "Fragrant chicken noodle soup with fresh herbs, a squeeze of lime and a deeply savory broth."
-  },
-  {
     "id": "tom-khem",
-    "name": "Tom Khem",
+    "name": "Daddy's Tom Khem",
     "category": "Pork",
     "time": 45,
     "emoji": "🍲",
@@ -352,7 +244,7 @@
   },
   {
     "id": "nachos",
-    "name": "Nachos",
+    "name": "Mettayo's Nachos",
     "category": "Beef",
     "time": 15,
     "emoji": "🧀",
