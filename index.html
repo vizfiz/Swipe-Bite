@@ -79,6 +79,15 @@
         }
       }
 
+      function shuffleMeals(meals) {
+        const shuffled = [...meals];
+        for (let index = shuffled.length - 1; index > 0; index -= 1) {
+          const randomIndex = Math.floor(Math.random() * (index + 1));
+          [shuffled[index], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[index]];
+        }
+        return shuffled;
+      }
+
       function App() {
         const [catalogMeals, setCatalogMeals] = useState(null);
         const [mealLoadError, setMealLoadError] = useState("");
@@ -93,7 +102,7 @@
         const dragStart = useRef(null);
         const formName = useRef(null);
 
-        const meals = useMemo(() => [...(catalogMeals || []), ...customMeals], [catalogMeals, customMeals]);
+        const meals = useMemo(() => shuffleMeals([...(catalogMeals || []), ...customMeals]), [catalogMeals, customMeals]);
         const pickedMeals = meals.filter((meal) => pickedIds.includes(meal.id));
         const unseenMeals = meals.filter((meal) => !pickedIds.includes(meal.id) && !skippedIds.includes(meal.id));
         const currentMeal = unseenMeals[0];
